@@ -1,5 +1,7 @@
 # Dublin Bikes Forecast
 
+**How it was built:** Designed and directed by Aleksandrs Drozdovs, built with Claude Code. Tests decide when it is done.
+
 > **Status: offline since 2026-07-23.** This service ran from 2026-07-21 to
 > 2026-07-23 and stopped because the Oracle Cloud account hosting it was
 > terminated in July 2026. The last real data is the poll of 2026-07-23
